@@ -1,12 +1,12 @@
 Make sure AUTHORS.txt is up-to-date. Run this to update the file:
 
-```
+```shell
 grunt update-authors
 ```
 
 Clone jquery-release, cd inside and run the script:
 
-```
+```shell
 node release.js --remote=jquery/jquery-ui
 ```
 
@@ -126,7 +126,10 @@ If any of these fail, try `ssh builder-01.ops.jquery.net` and look into `/usr/lo
 
 See previous blog post for outline. Pick the right one for major/minor releases.
 
-1. Use the generated `contributors` file for the list of people to thank. Remove duplicates (mostly username vs full name). Use this to generated comma-separated list: `ruby -e 'puts File.read("contributors.txt").split("\n").join(", ")' | pbcopy`
+1. Use the generated `contributors` file for the list of people to thank. Remove duplicates (mostly username vs full name). Use this to generated comma-separated list:
+```shell
+ruby -e 'puts File.read("contributors.txt").split("\n").join(", ")' | pbcopy
+```
 2. Search for the previous version number and update all references.
 3. Reference the right upgrade guide and changelog.
 4. Update the narrative parts, usually the first paragraph.
