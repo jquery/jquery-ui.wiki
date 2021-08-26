@@ -12,9 +12,9 @@ node release.js --remote=jquery/jquery-ui
 
 Before push the tag, check a few files:
 
-* dist/cdn, should have a regular and a min js file, along with all themes
-* themes/ and ui/ should have @VERSION replaced
-* added or updated version property in bower.json and package.json
+* `dist/cdn`, should have a regular and a min js file, along with all themes
+* `themes/` and `ui/` should have `@VERSION` replaced
+* added or updated version property in `bower.json` and `package.json`
 
 ### Dry Run
 
@@ -29,14 +29,14 @@ If you screw up, and you even pushed the tag or the `main` branch, delete the ta
 For a pre-release, run `node release --pre-release={version}`.
 
 * The only CDN that gets updated is the jQuery CDN (automated).
-* The first pre-release will require creating a new versioned site for api.jqueryui.com.
+* The first pre-release will require creating a new versioned site for `api.jqueryui.com`.
     * All pre-releases require updating the CDN version for the API demos.
 * jqueryui.com will continue to run demos from the current stable version.
 * Skip notifying other projects.
 
 # Create Changelog
 
-The release script generates a shell for the changelog along with a dump of all commits and closed tickets. Finalize the changelog, by looking for all remaining __TICKETREF__ entries, and either fixing the missing reference, deleting the placeholder but keeping the line, or deleting the entire line. Then add it to the jqueryui.com repo:
+The release script generates a shell for the changelog along with a dump of all commits and closed tickets. Finalize the changelog, by looking for all remaining `__TICKETREF__` entries, and either fixing the missing reference, deleting the placeholder but keeping the line, or deleting the entire line. Then add it to the `jqueryui.com` repo:
 
 * Add `page/changelog/{version}.md`.
 * Modify `page/changelog.md` to include a link to the new changelog.
@@ -52,13 +52,13 @@ Set the release date for the new version.
 
 Create a version for the next release if it doesn't exist yet.
 
-Edit Trac homepage to link to reports for next version: [http://bugs.jqueryui.com/wiki/WikiStart?action=edit](http://bugs.jqueryui.com/wiki/WikiStart?action=edit)
+Edit Trac homepage to link to reports for next version: [https://bugs.jqueryui.com/wiki/WikiStart?action=edit](https://bugs.jqueryui.com/wiki/WikiStart?action=edit)
 
 # Update CDNs
 
 ## jQuery CDN
 
-Nothing to do here, all automated. Just check that the new release is on [code.jquery.com](http://code.jquery.com).
+Nothing to do here, all automated. Just check that the new release is on [code.jquery.com](https://code.jquery.com).
 
 ## Google CDN
 
@@ -86,17 +86,17 @@ Nothing to do here, all automated. Just check that the new release is on [code.j
 6. Update package.json with new `download.jqueryui.com` version.
 7. `npm install`
 8. Add code and theme zips to `/resources/download/`
-    1. Run `grunt build-download create-quickdownload` (see [#9743](http://bugs.jqueryui.com/ticket/9743)).
+    1. Run `grunt build-download create-quickdownload` (see [#9743](https://bugs.jqueryui.com/ticket/9743)).
     2. Then add the new zip files, `git add` them.
 9. Commit and push to GitHub.
 
 # api.jqueryui.com
 
-1. If necessary, create a new x-x branch. To get it deployed:
-    1. Add to sites.php in jquery-wp-content
-    2. Update infrastructure `manifests/nodes/builder.pp`, push puppet-stage to GitHub
+1. If necessary, create a new `x-x` branch. To get it deployed:
+    1. Add to `sites.php` in `jquery-wp-content`
+    2. Update infrastructure `manifests/nodes/builder.pp`, push `puppet-stage` to GitHub
     3. Run puppet on jq01 and jq02 stage to test, afterwards next commit will deploy content
-2. If available, merge the x-x branch with updates for the new version into master.
+2. If available, merge the `x-x` branch with updates for the new version into master.
 3. Update versions in other files: Search for the previous version number and update all references.
 4. Commit and push to GitHub.
 
@@ -113,11 +113,11 @@ If any of these fail, try `ssh builder-01.ops.jquery.net` and look into `/usr/lo
 # Finally
 
 1. Review everything on stage.
-2. If there was a infrastructure change, merge puppet-stage to puppet-master
-3. Push the previously create tag for download.jqueryui.com to GitHub.
-4. Tag jqueryui.com and push to GitHub.
-5. Tag api.jqueryui.com and push to GitHub.
-6. Tag jquery-wp-content and push to GitHub.
+2. If there was a infrastructure change, merge puppet-stage to `puppet-master`.
+3. Push the previously create tag for `download.jqueryui.com` to GitHub.
+4. Tag `jqueryui.com` and push to GitHub.
+5. Tag `api.jqueryui.com` and push to GitHub.
+6. Tag `jquery-wp-content` and push to GitHub.
 7. Verify results on live server.
 
 * * *
@@ -138,7 +138,7 @@ ruby -e 'puts File.read("contributors.txt").split("\n").join(", ")' | pbcopy
 
 # Tweet about it
 
- Look at previous release tweets for references. Don't get too creative.
+Look at previous release tweets for references. Don't get too creative.
 
 # Notify other projects to update
 
