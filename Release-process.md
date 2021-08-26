@@ -82,10 +82,10 @@ Nothing to do here, all automated. Just check that the new release is on [code.j
 2. Update homepage versions and links.
 3. Update version and supported browsers on browser-support page.
 4. Add pages for any new widgets (and add it to the demos index, if still necessary).
-5. Update page/download/all.md to include the new release.
-6. Update package.json with new download.jqueryui.com version.
+5. Update `page/download/all.md` to include the new release.
+6. Update package.json with new `download.jqueryui.com` version.
 7. `npm install`
-8. Add code and theme zips to /resources/download/
+8. Add code and theme zips to `/resources/download/`
     1. Run `grunt build-download create-quickdownload` (see [#9743](http://bugs.jqueryui.com/ticket/9743)).
     2. Then add the new zip files, `git add` them.
 9. Commit and push to GitHub.
