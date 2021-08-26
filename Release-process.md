@@ -22,7 +22,7 @@ To test the release process (it changes all the time), run the script against a 
 
 ### Fixing A Bad Release
 
-If you screw up, and you even pushed the tag or master commit, delete the tag before anyone gets a chance to pull it and revert the master commit.
+If you screw up, and you even pushed the tag or the `main` branch, delete the tag before anyone gets a chance to pull it and revert the `main` commit.
 
 # Pre-releases
 
@@ -73,8 +73,8 @@ Nothing to do here, all automated. Just check that the new release is on [code.j
 1. Update `config.json` to include the new version. Update the jQuery version if necessary.
 2. Add/update template/zip/index-*.html to include any new widgets
 3. Commit
-4. Run `npm version patch` and `npm publish `
-5. Push master to GitHub (don't push the tag).
+4. Run `npm version patch` and `npm publish`
+5. Push `main` to GitHub (don't push the tag).
 
 # jqueryui.com
 
