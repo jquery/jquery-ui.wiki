@@ -48,9 +48,11 @@ If this is a major release, create an upgrade guide.
 
 # Update GitHub
 
-If this is a stable release, close the relevant milestone on GitHub.
+* Create a milestone for the next release if one doesn't exist yet.
+* If this is a stable release, close the relevant milestone on GitHub. Move any open issues/PRs in that milestone to a milestone for the next version.
+* For stable versions: go to the Releases tab and create an entry for the release. It should be very simple, it should mostly link to the release blog post. See previous entries for a pattern.
 
-Create a milestone for the next release if it doesn't exist yet.
+Go to the Releases tab
 
 # Update CDNs
 
