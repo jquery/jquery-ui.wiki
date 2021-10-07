@@ -69,7 +69,7 @@ Nothing to do here, all automated. Just check that the new release is on [code.j
 # download.jqueryui.com
 
 1. Update `config.json` to include the new version. Update the jQuery version if necessary.
-2. Add/update template/zip/index-*.html to include any new widgets
+2. Add/update `template/zip/index-*.html` to include any new widgets
 3. Commit
 4. Run `npm version patch` and `npm publish`
 5. Push `main` to GitHub (don't push the tag).
