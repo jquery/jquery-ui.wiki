@@ -46,13 +46,11 @@ If this is a major release, create an upgrade guide.
 1. Add `page/upgrade-guide/{version}.md`.
 2. Modify `page/upgrade-guide.md` to include a link to the new upgrade guide.
 
-# Update Trac
+# Update GitHub
 
-Set the release date for the new version.
+If this is a stable release, close the relevant milestone on GitHub.
 
-Create a version for the next release if it doesn't exist yet.
-
-Edit Trac homepage to link to reports for next version: [https://bugs.jqueryui.com/wiki/WikiStart?action=edit](https://bugs.jqueryui.com/wiki/WikiStart?action=edit)
+Create a milestone for the next release if it doesn't exist yet.
 
 # Update CDNs
 
