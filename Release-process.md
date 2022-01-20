@@ -50,9 +50,7 @@ If this is a major release, create an upgrade guide.
 
 * Create a milestone for the next release if one doesn't exist yet.
 * If this is a stable release, close the relevant milestone on GitHub. Move any open issues/PRs in that milestone to a milestone for the next version.
-* For stable versions: go to the Releases tab and create an entry for the release. It should be very simple, it should mostly link to the release blog post. See previous entries for a pattern.
-
-Go to the Releases tab
+* For stable versions: go to [the Releases tab](https://github.com/jquery/jquery-ui/releases) and create an entry for the release. It should be very simple, it should mostly link to the release blog post. See previous entries for a pattern.
 
 # Update CDNs
 
