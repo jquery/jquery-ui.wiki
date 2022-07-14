@@ -56,7 +56,7 @@ If this is a major release, create an upgrade guide.
 
 ## jQuery CDN
 
-Nothing to do here, all automated. Just check that the new release is on [code.jquery.com](https://code.jquery.com).
+Nothing to do here, all automated. Just check that the new release is on [releases.jquery.com](https://releases.jquery.com).
 
 ## Google CDN
 
