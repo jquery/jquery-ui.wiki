@@ -10,7 +10,7 @@ Clone jquery-release, cd inside and run the script:
 node release.js --remote=jquery/jquery-ui
 ```
 
-Before push the tag, check a few files:
+Before pushing the tag, check a few files:
 
 * `dist/cdn`, should have a regular and a min js file, along with all themes
 * `themes/` and `ui/` should have `@VERSION` replaced
@@ -72,7 +72,7 @@ Nothing to do here, all automated. Just check that the new release is on [releas
 2. Add/update `template/zip/index-*.html` to include any new widgets
 3. Commit
 4. Run `npm version patch` and `npm publish`
-5. Push `main` to GitHub (don't push the tag).
+5. Push `main` and the new tag to GitHub.
 
 # jqueryui.com
 
@@ -112,7 +112,7 @@ If any of these fail, try `ssh builder-01.ops.jquery.net` and look into `/usr/lo
 
 1. Review everything on stage.
 2. If there was a infrastructure change, merge puppet-stage to `puppet-master`.
-3. Push the previously create tag for `download.jqueryui.com` to GitHub.
+3. Point the `deployed` branch to the previously created tag in `download.jqueryui.com`, push the `deployed` branch.
 4. Tag `jqueryui.com` and push to GitHub.
 5. Tag `api.jqueryui.com` and push to GitHub.
 6. Tag `jquery-wp-content` and push to GitHub.
