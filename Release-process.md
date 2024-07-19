@@ -92,7 +92,8 @@ Nothing to do here, all automated. Just check that the new release is on [releas
 
 1. If necessary, create a new `x-x` branch. To get it deployed:
     1. Add to `sites.php` in `jquery-wp-content`
-    2. Update `hieradata/common.yaml` in `infrastructure-puppet`, push `staging` to GitHub
+    2. Update infrastructure `manifests/nodes/builder.pp`, push `puppet-stage` to GitHub
+    3. Run puppet on jq01 and jq02 stage to test, afterwards next commit will deploy content
 2. If available, merge the `x-x` branch with updates for the new version into master.
 3. Update versions in other files: Search for the previous version number and update all references.
 4. Commit and push to GitHub.
@@ -110,7 +111,7 @@ If any of these fail, try `ssh builder-01.ops.jquery.net` and look into `/usr/lo
 # Finally
 
 1. Review everything on stage.
-2. If there was an `infrastructure-puppet` change, merge `staging` to `production`.
+2. If there was a infrastructure change, merge puppet-stage to `puppet-master`.
 3. Point the `deployed` branch to the previously created tag in `download.jqueryui.com`, push the `deployed` branch.
 4. Tag `jqueryui.com` and push to GitHub.
 5. Tag `api.jqueryui.com` and push to GitHub.
