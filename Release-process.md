@@ -4,7 +4,7 @@ Make sure AUTHORS.txt is up-to-date. Run this to update the file:
 grunt update-authors
 ```
 
-Clone jquery-release, cd inside and run the script:
+Clone jquery-release, cd inside, run `npm install` and then run the script:
 
 ```shell
 node release.js --remote=jquery/jquery-ui
