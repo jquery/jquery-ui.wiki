@@ -14,7 +14,7 @@ Before pushing the tag, check a few files:
 
 * `dist/cdn`, should have a regular and a min js file, along with all themes
 * `themes/` and `ui/` should have `@VERSION` replaced
-* added or updated version property in `bower.json` and `package.json`
+* added or updated version properties in `package.json` and `package-lock.json`
 
 ### Dry Run
 
