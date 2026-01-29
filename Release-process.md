@@ -62,10 +62,6 @@ Nothing to do here, all automated. Just check that the new release is on [releas
 
 1. Email Google and attach zip.
 
-## Microsoft CDN
-
-1. Use CDN upload tool and email Microsoft.
-
 # download.jqueryui.com
 
 1. Update `config.json` to include the new version. Update the jQuery version if necessary.
